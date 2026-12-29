@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>INVO — تطبيق إدارة المخزون والمبيعات</title>
+<meta name="description" content="INVO تطبيق سطح مكتب لإدارة المخزون والمبيعات ونقاط البيع للمتاجر والمقاهي." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1c2b2a;
+    --paper:#f6f3ec;
+    --paper-raised:#ffffff;
+    --accent:#1f6e5c;
+    --accent-ink:#ffffff;
+    --line:#dcd6c6;
+    --muted:#5c6b64;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#eef0ec;
+      --paper:#15201d;
+      --paper-raised:#1c2a26;
+      --accent:#5fcf9f;
+      --accent-ink:#0b1715;
+      --line:#2b3a35;
+      --muted:#9fb0a8;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Cairo', system-ui, sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.8;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:48px 20px 80px;}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:36px;}
+  .mark{
+    width:46px;height:46px;border-radius:12px;
+    background:var(--accent);color:var(--accent-ink);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:20px;flex-shrink:0;
+  }
+  h1{font-size:22px;margin:0;}
+  .tagline{color:var(--muted);font-size:14px;margin-top:2px;}
+  h2{font-size:18px;border-inline-start:4px solid var(--accent);padding-inline-start:12px;margin:40px 0 14px;}
+  p{margin:0 0 14px;color:var(--ink);}
+  .card{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px 22px;
+  }
+  ul{margin:0;padding-inline-start:22px;}
+  li{margin-bottom:8px;color:var(--ink);}
+  footer{
+    margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
+    font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  }
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">IN</div>
+      <div>
+        <h1>INVO</h1>
+        <div class="tagline">تطبيق سطح مكتب لإدارة المخزون ونقاط البيع</div>
+      </div>
+    </header>
+
+    <div class="card">
+      <p>
+        INVO تطبيق سطح مكتب (Electron) موجّه للمتاجر والمقاهي الصغيرة والمتوسطة، يُستخدم لإدارة المخزون،
+        تسجيل فواتير البيع، متابعة الديون والمدفوعات، إدارة الكاشيرية وصلاحياتها، وإصدار تقارير يومية عن المبيعات.
+        يعمل التطبيق محلياً بالكامل على جهاز المتجر، وبياناته مخزَّنة في قاعدة بيانات محلية خاصة بصاحب المتجر.
+      </p>
+      <p>
+        من ضمن ميزات التطبيق خاصية اختيارية للنسخ الاحتياطي، تتيح لصاحب المتجر — إن أراد — ربط حساب
+        Google Drive الخاص به لرفع نسخة احتياطية من قاعدة بياناته واسترجاعها عند الحاجة.
+      </p>
+    </div>
+
+    <h2>الخصوصية</h2>
+    <p>
+      لمعرفة كيف يتعامل INVO مع بيانات Google عند استخدام ميزة النسخ الاحتياطي عبر Google Drive،
+      يرجى الاطلاع على <a href="./privacy.html">سياسة الخصوصية</a>.
+    </p>
+
+    <footer>
+      <span>INVO</span>
+      <span><a href="./privacy.html">سياسة الخصوصية</a></span>
+    </footer>
+  </div>
+</body>
+</html>

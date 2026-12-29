@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>سياسة الخصوصية — INVO</title>
+<meta name="description" content="سياسة الخصوصية الخاصة بتطبيق INVO وتعامله مع بيانات Google Drive." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1c2b2a;
+    --paper:#f6f3ec;
+    --paper-raised:#ffffff;
+    --accent:#1f6e5c;
+    --accent-ink:#ffffff;
+    --line:#dcd6c6;
+    --muted:#5c6b64;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#eef0ec;
+      --paper:#15201d;
+      --paper-raised:#1c2a26;
+      --accent:#5fcf9f;
+      --accent-ink:#0b1715;
+      --line:#2b3a35;
+      --muted:#9fb0a8;
+    }
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Cairo', system-ui, sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.85;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:48px 20px 80px;}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:36px;}
+  .mark{
+    width:46px;height:46px;border-radius:12px;
+    background:var(--accent);color:var(--accent-ink);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:20px;flex-shrink:0;
+  }
+  h1{font-size:22px;margin:0;}
+  .tagline{color:var(--muted);font-size:14px;margin-top:2px;}
+  h2{font-size:18px;border-inline-start:4px solid var(--accent);padding-inline-start:12px;margin:36px 0 14px;}
+  p{margin:0 0 14px;}
+  ul{margin:0 0 14px;padding-inline-start:22px;}
+  li{margin-bottom:8px;}
+  .updated{color:var(--muted);font-size:13px;margin-bottom:28px;}
+  .card{
+    background:var(--paper-raised);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px 22px;
+  }
+  footer{
+    margin-top:56px;padding-top:20px;border-top:1px solid var(--line);
+    font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  }
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">IN</div>
+      <div>
+        <h1>سياسة الخصوصية</h1>
+        <div class="tagline">INVO — تطبيق إدارة المخزون والمبيعات</div>
+      </div>
+    </header>
+
+    <div class="updated">آخر تحديث: ٢٩ ديسمبر ٢٠٢٦</div>
+
+    <div class="card">
+      <h2 style="margin-top:0;">ما هو INVO</h2>
+      <p>
+        INVO تطبيق سطح مكتب يعمل محلياً على جهاز صاحب المتجر، لإدارة المخزون والمبيعات ونقاط البيع.
+        جميع بيانات المتجر (المنتجات، الفواتير، الديون، المستخدمون) تُخزَّن في قاعدة بيانات محلية على
+        جهاز المستخدم، ولا تُرسَل إلى أي خادم تابع لنا.
+      </p>
+
+      <h2>استخدام بيانات Google</h2>
+      <p>
+        يوفّر INVO ميزة <strong>اختيارية</strong> للنسخ الاحتياطي، تتيح لصاحب المتجر ربط حساب
+        Google Drive الخاص به (باختياره الشخصي، وبموافقته الصريحة عبر تسجيل الدخول بحساب Google)
+        لغرض واحد فقط:
+      </p>
+      <ul>
+        <li>رفع ملف نسخة احتياطية واحد يحتوي على قاعدة بيانات المتجر، إلى حساب Google Drive الخاص بالمستخدم نفسه.</li>
+        <li>استرجاع ذلك الملف نفسه عند طلب المستخدم، لاستعادة نسخة سابقة من بياناته.</li>
+      </ul>
+      <p>
+        يستخدم التطبيق صلاحية Google Drive المحدودة المعروفة باسم
+        <code>drive.file</code>، والتي تسمح للتطبيق بالوصول <strong>فقط</strong> إلى الملفات التي
+        أنشأها هو نفسه. هذا يعني أن INVO لا يستطيع رؤية أو الوصول إلى أي ملف آخر موجود في حساب Google Drive
+        الخاص بالمستخدم، مهما كان نوعه.
+      </p>
+
+      <h2>ما لا يفعله INVO ببيانات Google</h2>
+      <ul>
+        <li>لا يشارك أي بيانات مع أي طرف ثالث.</li>
+        <li>لا يستخدم البيانات لأي غرض إعلاني أو تسويقي.</li>
+        <li>لا يقرأ أو يحلّل محتوى بيانات المستخدم خارج غرض النسخ الاحتياطي والاسترجاع المذكور أعلاه.</li>
+        <li>لا يحتفظ بأي نسخة من بيانات المستخدم على خوادم تابعة لنا — التواصل يكون مباشرة بين التطبيق
+          (على جهاز المستخدم) وحساب Google Drive الخاص بالمستخدم نفسه.</li>
+      </ul>
+
+      <h2>التحكم والإلغاء</h2>
+      <p>
+        يمكن لصاحب المتجر إلغاء ربط Google Drive من داخل إعدادات التطبيق في أي وقت، أو من إعدادات حسابه
+        على Google مباشرة (صفحة
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">الأذونات والتطبيقات المرتبطة</a>)،
+        مما يوقف أي وصول فوراً.
+      </p>
+
+      <h2>التواصل</h2>
+      <p>
+        لأي استفسار يخص هذه السياسة أو تعامل التطبيق مع بياناتك، يمكن التواصل عبر صفحة المستودع على GitHub:
+        <a href="https://github.com/abdalkarimnou/INVO" target="_blank" rel="noopener">github.com/abdalkarimnou/INVO</a>.
+      </p>
+    </div>
+
+    <footer>
+      <span>INVO</span>
+      <span><a href="./index.html">الصفحة الرئيسية</a></span>
+    </footer>
+  </div>
+</body>
+</html>
